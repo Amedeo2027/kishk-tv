@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280, user-scalable=no">
+<title>خطب الشيخ عبد الحميد كشك</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="side">
+    <div id="logo">🕌</div>
+    <h1>خطب الشيخ<br>عبد الحميد كشك</h1>
+    <p class="sub">رحمه الله تعالى</p>
+    <div id="count"></div>
+    <div id="tabs">
+      <button class="tab fc" data-tab="all">كل الخطب</button>
+      <button class="tab fc" data-tab="fav">المفضلة ★</button>
+      <button class="tab fc" data-tab="search">بحث</button>
+    </div>
+    <div id="now-box" class="hide">
+      <div id="now-title"></div>
+      <div id="bar-wrap"><div id="bar"></div></div>
+      <div id="times"><span id="t-cur">0:00</span><span id="t-dur">0:00</span></div>
+      <div id="controls">
+        <button class="ctl fc" id="c-prev" title="السابق">⏮</button>
+        <button class="ctl fc" id="c-back" title="رجوع دقيقة">⏪</button>
+        <button class="ctl big fc" id="c-play" title="تشغيل/إيقاف">▶</button>
+        <button class="ctl fc" id="c-fwd" title="تقديم دقيقة">⏩</button>
+        <button class="ctl fc" id="c-next" title="التالي">⏭</button>
+      </div>
+      <div id="hint">الأحمر: مفضلة · الأصفر: بحث</div>
+    </div>
+  </div>
+  <div id="main">
+    <div id="search-box" class="hide">
+      <input id="search" class="fc" type="text" placeholder="اكتب كلمة من عنوان الخطبة…">
+    </div>
+    <div id="list"></div>
+    <div id="empty" class="hide">لا توجد نتائج</div>
+  </div>
+</div>
+<audio id="audio"></audio>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
